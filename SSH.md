@@ -13,4 +13,6 @@ Create these aliases for convenience:
 Run 'agent' once on your machine, and 'sshagent' for every shell instance<br><br>
 You can modify the -t flag in `ssh-agent -t 86400` to adjust the time needed to reenter your passphrase (in seconds)<br><br>
 4. To prevent password login to root, add the following to /etc/ssh/sshd_config:  
-`PermitRootLogin prohibit-password`
+`PermitRootLogin prohibit-password`  
+5. To prevent login to a user, add the following to /etc/ssh/sshd_config:  
+`PasswordAuthentication no`
