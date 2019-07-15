@@ -1,3 +1,1 @@
-SSH passwordless login: https://www.cs.utah.edu/~bigler/code/sshkeys.html  
-DSA 2048-bit is invalid  
-chmod 600 files in which the key is saved
+Please refer to https://github.com/nimbo3/DataPirates/wiki/Login-Password-Less-To-Server-Using-SSH-Key-Pair
