@@ -1,1 +1,1 @@
-SSH passwordless login with key: https://www.cs.utah.edu/~bigler/code/sshkeys.html
+SSH passwordless login: https://www.cs.utah.edu/~bigler/code/sshkeys.html
