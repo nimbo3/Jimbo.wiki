@@ -1,5 +1,5 @@
 1. Generate a key pair (You can skip this stage if you already have a key pair):  
-`ssh-keygen -t rsa -b 2048`  
+`ssh-keygen -t rsa -b 2048`<br><br>
 2. Copy your **public** key to the remote machine  
 `cat ~/.ssh/id_dsa.pub | ssh user@remote.machine.com 'cat >> .ssh/authorized_keys'`  
 or  
