@@ -16,3 +16,6 @@ now execute this. you should see 'root' as output : `sudo whoami`
     `Port 3031`   
     `PermitRootLogin no`   
     `AllowUsers jimbo`   
+
+5. execute this command to restart sshd service:   
+    `sudo service sshd restart`
