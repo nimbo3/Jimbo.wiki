@@ -12,7 +12,7 @@ now execute this. you should see 'root' as output : `sudo whoami`
 
 4. Access SSH connect to new user:  
    edit /etc/ssh/sshd_config with this command: `vim /etc/ssh/sshd_config`  
-   add following lines at the end of file:  
-    `Port 1234`  
-    `PermitRootLogin no`  
-    `AllowUsers jim`
+   add following lines at the end of file:   
+    `Port 3031`   
+    `PermitRootLogin no`   
+    `AllowUsers jim`   
