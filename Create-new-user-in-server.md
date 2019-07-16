@@ -10,7 +10,7 @@ now execute this. you should see 'root' as output : `sudo whoami`
 
 [link](https://linuxize.com/post/how-to-create-a-sudo-user-on-ubuntu/)
 
-4. Access SSH connect to new user:  
+4. [Access SSH connect to new user](https://askubuntu.com/questions/16650/create-a-new-ssh-user-on-ubuntu-server):  
    edit /etc/ssh/sshd_config with this command: `vim /etc/ssh/sshd_config`  
    add following lines at the end of file:   
     `Port 3031`   
