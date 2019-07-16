@@ -15,4 +15,4 @@ now execute this. you should see 'root' as output : `sudo whoami`
    add following lines at the end of file:   
     `Port 3031`   
     `PermitRootLogin no`   
-    `AllowUsers jim`   
+    `AllowUsers jimbo`   
