@@ -7,4 +7,4 @@ see the result for some of pages:
   - [View result details](https://srv-file4.gofile.io/download/29ZQUW/test-2.csv) 39456778 Bytes -> 11230816 Bytes (71.5% compression)
    
 - [https://www.aljazeera.com/topics/regions/middleeast.html](https://www.aljazeera.com/topics/regions/middleeast.html)
-  - [View result details](https://srv-file4.gofile.io/download/JUZYwk/test-3.csv) 30966038 Bytes -> 7035121 Bytes (73.3% compression)
+  - [View result details](https://srv-file4.gofile.io/download/JUZYwk/test-3.csv) 30966038 Bytes -> 7035121 Bytes (77.3% compression)
