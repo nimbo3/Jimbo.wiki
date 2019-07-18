@@ -2,19 +2,18 @@ you should installed Java before starting
 
 ## first, download an appropriate version of Hadoop:
 ### for each node:
-`cd ~/  
-$ wget http://mirror.cc.columbia.edu/pub/software/apache/hadoop/common/hadoop-2.7.1/hadoop-2.7.1.tar.gz  
-$ sudo tar vxzf hadoop-2.7.1.tar.gz -C /usr/local  
-$ cd /usr/local  
-$ sudo mv hadoop-2.7.1 hadoop  
-$ sudo chown -R hadoop:hadoop hadoop  
-$ sudo chown -R hadoop:hadoop /home/hadoop/mydata/hdfs  
-$ cd`
+`cd ~/  ` 
+`$ wget http://mirror.cc.columbia.edu/pub/software/apache/hadoop/common/hadoop-2.7.1/hadoop-2.7.1.tar.gz  `
+`$ sudo tar vxzf hadoop-2.7.1.tar.gz -C /usr/local  `
+`$ cd /usr/local  `
+`$ sudo mv hadoop-2.7.1 hadoop  `
+`$ sudo chown -R hadoop:hadoop hadoop  `
+`$ sudo chown -R hadoop:hadoop /home/hadoop/mydata/hdfs  `
+`$ cd`
 
 ## then (add Hadoop variables) :
 ### for each node:
 `echo "  
-# HADOOP  
 export JAVA_HOME=/usr/lib/jvm/jdk/  
 export HADOOP_HOME=/usr/local/hadoop  
 export PATH=$PATH:$HADOOP_HOME/bin  
@@ -41,12 +40,12 @@ change JAVA_HOME;
 
 ### core-site.xml
 
-`<configuration>  
-<property>  
- <name>fs.default.name</name>  
- <value>hdfs://hadoop-master:9000</value>  
-</property>  
-</configuration>`  
+`<configuration>  ` 
+`<property>  `
+ `<name>fs.default.name</name>  `
+ `<value>hdfs://hadoop-master:9000</value>  `
+`</property>  `
+`</configuration>`  
 
 ### hdfs-site.xml
 
