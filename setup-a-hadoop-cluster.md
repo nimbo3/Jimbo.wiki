@@ -2,7 +2,8 @@ you should installed Java before starting
 
 ## first, download an appropriate version of Hadoop:
 ### for each node:
-`cd ~/
+`cd ~/  
+
 $ wget http://mirror.cc.columbia.edu/pub/software/apache/hadoop/common/hadoop-2.7.1/hadoop-2.7.1.tar.gz
 $ sudo tar vxzf hadoop-2.7.1.tar.gz -C /usr/local
 $ cd /usr/local
