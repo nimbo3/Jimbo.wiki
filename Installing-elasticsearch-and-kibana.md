@@ -104,6 +104,10 @@ server {
 
     server_name _;
 
+    auth_basic "Restricted Access";
+    auth_basic_user_file /etc/nginx/htpasswd.users;
+
+
     location / {
         proxy_pass http://localhost:5601;
         proxy_http_version 1.1;
@@ -118,6 +122,17 @@ Then check the configuration for syntax errors:
 ```
 sudo nginx -t
 ```
+  
+  
+Then create new user for accessing Kibana with Nginx proxy:
+```
+sudo apt-get update
+sudo apt-get install apache2-utils
+touch /etc/nginx/htpasswd.users
+htpasswd /etc/nginx/htpasswd.users [username]
+```
+enter password and press enter to create user.
+  
 If any errors are reported in your output, go back and double check that the content you placed in your configuration file was added correctly. Once you see syntax is ok in the output, go ahead and start the Nginx service:
 ```
 sudo systemctl enable nginx
