@@ -35,7 +35,7 @@ in your system type the followings command :
 `cd  target/universal/`  
 `unzip  kafka-manager-1.1.zip`  
 `cd kafka-manager-1.1`  
-`./bin/kafka-manager -Dkafka-manager.zkhosts="localhost:2181" Dhttp.port=16000`  
+`./bin/kafka-manager -Dkafka-manager.zkhosts="localhost:2181" -Dhttp.port=16000`  
 now port 9000 is given for kafka manager if you dont change it.   
 check firewall and than in your chrome go to port 16000 of your server (`...:16000`)  
 [link](http://chennaihug.org/knowledgebase/yahoo-kafka-manager/)  
