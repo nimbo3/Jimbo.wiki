@@ -1,4 +1,4 @@
-Refer to [Quick Start - Standalone HBase](https://hbase.apache.org/book.html#quickstart)
+Please refer to [Quick Start - Standalone HBase](https://hbase.apache.org/book.html#quickstart)
 
 Notes:
 1. Setting JAVA_HOME in hbase-env.sh is absolutely necessary
