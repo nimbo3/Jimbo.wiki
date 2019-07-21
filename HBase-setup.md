@@ -1,0 +1,1 @@
+Refer to [Quick Start - Standalone HBase](https://hbase.apache.org/book.html#quickstart)
