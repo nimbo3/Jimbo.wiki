@@ -1,6 +1,16 @@
 1. Download [Prometheus JMX Exporter](https://github.com/prometheus/jmx_exporter)  
 2. Create a (possibly empty) .yaml config file
-3. Add `-javaagent:/path/jmx_prometheus_javaagent-VERSION.jar=PORT:/path/CONFIG_FILE.yaml` to HBASE_OPTS in hbase-env.sh
+3. Add  
+```
+if [ `lsof -n -i:7000 | grep LISTEN | wc -l` == "0" ]; then
+  export HBASE_OPTS="$HBASE_OPTS -javaagent:/PATH/jmx_exporter_javaagent-VERSION.jar=7000:/PATH/CONFIG_FILE.yaml"
+fi
+```  
+right after the lines
+```
+COMMAND=$1
+shift
+```  
 4. Add a job to Prometheus configs under `scrape-configs`  
 ```
 - job_name: 'JOB_NAME'
