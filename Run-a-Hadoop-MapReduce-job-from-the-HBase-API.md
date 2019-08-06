@@ -1,0 +1,1 @@
+`hbase PACKAGE_NAME CLASS_NAME[ parameters]`
