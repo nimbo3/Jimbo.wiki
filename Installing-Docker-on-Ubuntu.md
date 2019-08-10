@@ -42,3 +42,7 @@ sudo apt-get update
 ```
 sudo apt-get install docker-ce
 ```
+8. Verify that Docker CE is installed correctly by running the hello-world image:
+```
+sudo docker run hello-world
+```
