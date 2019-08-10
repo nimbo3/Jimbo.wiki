@@ -46,3 +46,4 @@ sudo apt-get install docker-ce
 ```
 sudo docker run hello-world
 ```
+For more information, visit [this page](https://docs.docker.com/v17.09/engine/installation/linux/docker-ce/ubuntu/#install-docker-ce-1)
