@@ -4,7 +4,7 @@ user1@host1 port1
 user2@host2 port2
 ...
 ```
-as the first argument to [this script](https://github.com/nimbo3/Jimbo/blob/master/scripts/ssh.sh) and run it to set up all SSH connection pairs
+as the first argument to [this script](https://github.com/nimbo3/Jimbo/blob/master/scripts/ssh.sh) and run it to set up all SSH connection pairs and skip to step 3
 1. Generate a key pair (You can skip this stage if you already have a key pair):  
 `ssh-keygen -t rsa -b 2048`<br><br>
 2. Copy your **public** key to the remote machine  
