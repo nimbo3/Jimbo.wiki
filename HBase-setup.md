@@ -1,3 +1,5 @@
+**HBase verison: 1.4.10**
+
 Please refer to [Quick Start - Standalone HBase](https://hbase.apache.org/book.html#quickstart)
 
 Notes:
