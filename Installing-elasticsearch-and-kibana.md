@@ -31,6 +31,9 @@ network.host: localhost
 . . .
 
 ```
+  
+You have to set `cluster.name`, `node.name` in elasticsearch.yml and `-Xms#g` and `-Xmx#g` in jvm.options
+  
 Save and close `elasticsearch.yml` by pressing `Esc`, followed by `:wq` and then `ENTER` if you're using `vim`. Then, start the Elasticsearch service with `systemctl`:
 ```
 sudo systemctl start elasticsearch
